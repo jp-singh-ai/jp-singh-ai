@@ -17,8 +17,8 @@
 Proofaro checks your meetings, documents and drafts against each other and catches changed commitments, conflicting numbers and missed details — showing you the original evidence before anything goes out. Privately, on your own machine, even offline after setup.
 
 - 🌐 Website & free checker: **[proofaro.ai](https://proofaro.ai)**
-- ⬇️ Release downloads: [localnote-releases](https://github.com/paulusa2429-wq/localnote-releases)
-- 🖥️ Website code: [localnote-website](https://github.com/paulusa2429-wq/localnote-website)
+- ⬇️ Release downloads: [localnote-releases](https://github.com/jp-singh-ai/localnote-releases)
+- 🖥️ Website code: [localnote-website](https://github.com/jp-singh-ai/localnote-website)
 
 ### 🧠 AI Expertise
 
@@ -61,7 +61,7 @@ Proofaro checks your meetings, documents and drafts against each other and catch
 
 <p>
   <a href="https://proofaro.ai"><img src="https://img.shields.io/badge/Proofaro-proofaro.ai-7C3AED?style=for-the-badge" alt="Proofaro"></a>
-  <a href="https://github.com/paulusa2429-wq"><img src="https://img.shields.io/badge/GitHub-paulusa2429--wq-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://github.com/jp-singh-ai"><img src="https://img.shields.io/badge/GitHub-paulusa2429--wq-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
 </p>
 
 <p align="center"><i>Privacy first. No cloud, no bots in your meetings — your data stays yours.</i></p>
