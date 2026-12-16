@@ -18,19 +18,7 @@ Proofaro checks your meetings, documents and drafts against each other and catch
 
 - 🌐 Website & free checker: **[proofaro.ai](https://proofaro.ai)**
 - ⬇️ Release downloads: [localnote-releases](https://github.com/paulusa2429-wq/localnote-releases)
-
-### 📌 More projects I'm building
-
-**🌙 Moonshot MAGAX** — a Web3 token presale project.
-- 🌐 Website: **[moonshotmagax.com](https://moonshotmagax.com)**
-
-**🧒 Milo & Mili – Nursery Rhymes** — a kids' learning channel on YouTube (the Choo Choo Train series: colors, shapes, counting, ABC), with an AI cartoon studio behind it — script to full episode.
-
-**🍭 Sweet Robo** — automated cotton candy vending machines — hardware, county health permits and cinema locations in progress. First location approved: Mountain View Cinema 16, CA.
-
-**🎤 [braj-ras-karaoke](https://github.com/paulusa2429-wq/braj-ras-karaoke)** — Braj Ras karaoke with a synced lyrics highlighter.
-
-**🖥️ [localnote-website](https://github.com/paulusa2429-wq/localnote-website)** — the marketing site for my private AI meeting-notes app.
+- 🖥️ Website code: [localnote-website](https://github.com/paulusa2429-wq/localnote-website)
 
 ### 🛠️ Tech I work with
 
