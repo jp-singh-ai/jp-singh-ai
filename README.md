@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Jatinder Pal Singh — Principal Forward Deployment Engineer · Ex-Apple · Founder, Proofaro" width="100%">
+  <img src="banner-v2.png" alt="Jatinder Pal Singh — Principal Forward Deployment Engineer · Ex-Apple · Founder, Proofaro" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm JP 👋</h1>
