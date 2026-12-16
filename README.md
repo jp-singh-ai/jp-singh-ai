@@ -61,7 +61,7 @@ Proofaro checks your meetings, documents and drafts against each other and catch
 
 <p>
   <a href="https://proofaro.ai"><img src="https://img.shields.io/badge/Proofaro-proofaro.ai-7C3AED?style=for-the-badge" alt="Proofaro"></a>
-  <a href="https://github.com/jp-singh-ai"><img src="https://img.shields.io/badge/GitHub-paulusa2429--wq-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://github.com/jp-singh-ai"><img src="https://img.shields.io/badge/GitHub-jp--singh--ai-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
 </p>
 
 <p align="center"><i>Privacy first. No cloud, no bots in your meetings — your data stays yours.</i></p>
