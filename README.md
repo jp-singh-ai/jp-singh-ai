@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="banner.png" alt="Jatinder Pal Singh — AI Tech Lead · Ex-Apple · Founder, Proofaro" width="100%">
+  <img src="banner.png" alt="Jatinder Pal Singh — Principal Forward Deployment Engineer · Ex-Apple · Founder, Proofaro" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm JP 👋</h1>
 
 <p align="center">
-  <b>AI Tech Lead · Ex-Apple · Founder of <a href="https://proofaro.ai">Proofaro</a></b><br>
+  <b>Principal Forward Deployment Engineer · Ex-Apple · Founder of <a href="https://proofaro.ai">Proofaro</a></b><br>
   I build AI products that respect your privacy — everything runs on your own computer.
 </p>
 
@@ -19,13 +19,18 @@ Proofaro checks your meetings, documents and drafts against each other and catch
 - 🌐 Website & free checker: **[proofaro.ai](https://proofaro.ai)**
 - ⬇️ Release downloads: [localnote-releases](https://github.com/paulusa2429-wq/localnote-releases)
 
-### 📌 More projects
+### 📌 More projects I'm building
 
-- 🌙 **Moonshot MAGAX** — a Web3 token presale project — [moonshotmagax.com](https://moonshotmagax.com)
-- 🧒 **Milo & Mili – Nursery Rhymes** — a kids' learning channel on YouTube (the Choo Choo Train series: colors, shapes, counting, ABC)
-- 🍭 **Sweet Robo** — automated cotton candy vending machines — hardware, permits and locations in progress
-- 🎤 **[braj-ras-karaoke](https://github.com/paulusa2429-wq/braj-ras-karaoke)** — Braj Ras karaoke with a synced lyrics highlighter
-- 🖥️ **[localnote-website](https://github.com/paulusa2429-wq/localnote-website)** — the marketing site for my private AI meeting-notes app
+**🌙 Moonshot MAGAX** — a Web3 token presale project.
+- 🌐 Website: **[moonshotmagax.com](https://moonshotmagax.com)**
+
+**🧒 Milo & Mili – Nursery Rhymes** — a kids' learning channel on YouTube (the Choo Choo Train series: colors, shapes, counting, ABC), with an AI cartoon studio behind it — script to full episode.
+
+**🍭 Sweet Robo** — automated cotton candy vending machines — hardware, county health permits and cinema locations in progress. First location approved: Mountain View Cinema 16, CA.
+
+**🎤 [braj-ras-karaoke](https://github.com/paulusa2429-wq/braj-ras-karaoke)** — Braj Ras karaoke with a synced lyrics highlighter.
+
+**🖥️ [localnote-website](https://github.com/paulusa2429-wq/localnote-website)** — the marketing site for my private AI meeting-notes app.
 
 ### 🛠️ Tech I work with
 
