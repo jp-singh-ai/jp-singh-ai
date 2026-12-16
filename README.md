@@ -57,13 +57,6 @@ Proofaro checks your meetings, documents and drafts against each other and catch
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
 </p>
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=paulusa2429-wq&show_icons=true&theme=tokyonight&hide_border=true" alt="JP's GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=paulusa2429-wq&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
-</p>
-
 ### 🤝 Connect
 
 <p>
